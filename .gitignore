@@ -1,6 +1,6 @@
-# PDF files
-*.pdf
-compiled_pdf/
+# PDF files - if you don't want to commit the PDF files, you can comment this out
+# *.pdf
+# compiled_pdf/
 
 
 # LaTeX auxiliary files
