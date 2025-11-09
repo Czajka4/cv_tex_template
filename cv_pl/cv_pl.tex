@@ -1,0 +1,190 @@
+% !TEX program = pdflatex
+% Kompilator: PdfLaTeX
+% Kodowanie: UTF-8
+
+% _____ IMPORTY PAKIETÓW I KONFIGURACJA _____
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc} % Kodowanie UTF-8
+\usepackage[margin=1.2cm]{geometry} % Marginesy dokumentu - zmniejszone dla bardziej zwartego wyglądu
+\usepackage{enumitem} % Lepsze listy
+\usepackage{hyperref} % Hiperłącza
+\usepackage{xcolor} % Kolory
+\usepackage{titlesec} % Formatowanie tytułów sekcji
+\usepackage{graphicx} % Obsługa obrazów
+\usepackage{helvet} % Czcionka Helvetica 
+\usepackage[T1]{fontenc} % Kodowanie czcionek dla polskich znaków
+
+% Definicja koloru granatowego
+\definecolor{navy}{RGB}{0,0,128}
+% Konfiguracja czcionek - Helvetica jako główna czcionka
+\renewcommand{\familydefault}{\sfdefault}
+
+% Konfiguracja hiperłączy
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue,
+    citecolor=black
+}
+
+% Formatowanie tytułów sekcji - kolor granatowy
+\titleformat{\section}
+{\large\bfseries\color{navy}}
+{}
+{0em}
+{}[\color{navy}\titlerule] % Cienka linia po tytule sekcji w kolorze granatowym
+
+% Usunięcie numeracji sekcji
+\setcounter{secnumdepth}{0}
+% Usunięcie wcięć akapitów
+\setlength{\parindent}{0pt}
+% Odstępy między akapitami
+\setlength{\parskip}{6pt}
+% Zmniejszenie odstępów między elementami listy
+\setlist{itemsep=2pt, parsep=2pt, topsep=4pt}
+
+
+% _____ POCZĄTEK DOKUMENTU _____
+\begin{document}
+
+% Nagłówek CV - dane osobowe po lewej, zdjęcie po prawej
+\begin{minipage}[t]{0.6\textwidth}
+    % Imię i nazwisko - duże, pogrubione
+    {\Huge\bfseries Jan Testowy}\\[0.01cm]
+    {\Large Programista Backend}\\[0.1cm]     
+
+    \textbf{Email:} test@example.com\\[0.1cm]
+    \textbf{Telefon:} +48 000 000 000\\[0.1cm]
+    \textbf{Lokalizaja:} Miasto TEST, Polska\\[0.1cm]
+    
+    \textbf{GitHub:} \href{https://github.com/test}{https://github.com/test}\\[0.1cm]
+    \textbf{LinkedIn:} \href{https://www.linkedin.com/test}{https://www.linkedin.com/test}\\[0.1cm]
+
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.2\textwidth}
+    \vspace{-0.7cm} 
+    \includegraphics[width=\textwidth]{img/img_template.png} % Plik ze zdjęciem
+\end{minipage}
+
+
+% Podsumowanie
+\section{Podsumowanie}
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+% Doświadczenie zawodowe
+\section{Doświadczenie zawodowe}
+
+\textbf{Senior Backend Developer} \hfill \textit{2022 - obecnie}\\
+\textit{Firma ABC Sp. z o.o.} \hfill Miasto TEST, Polska
+\begin{itemize}[leftmargin=1cm]
+    \item Projektowanie i implementacja API REST dla aplikacji e-commerce
+    \item Optymalizacja wydajności bazy danych PostgreSQL
+\end{itemize}
+
+\textbf{Backend Developer} \hfill \textit{2020 - 2022}\\
+\textit{Firma XYZ Ltd.} \hfill Miasto TEST, Polska
+\begin{itemize}[leftmargin=1cm]
+    \item Rozwój aplikacji Django dla klientów korporacyjnych
+    \item Integracja z zewnętrznymi API i systemami płatności
+    \item Implementacja systemu uwierzytelniania i autoryzacji
+    \item Prowadzenie code review i testów jednostkowych
+\end{itemize}
+
+\textbf{Junior Backend Developer} \hfill \textit{2019 - 2020}\\
+\textit{Startup TEST} \hfill Miasto TEST, Polska
+\begin{itemize}[leftmargin=1cm]
+    \item Tworzenie prostych API w Python/Flask
+    \item Praca z bazami danych MySQL
+    \item Współpraca z zespołem frontend w integracji API
+\end{itemize}
+
+% Projekty i portfolio
+\section{Projekty/Portfolio}
+
+\textbf{E-commerce Platform} \hfill \textit{2023}\\
+\href{https://github.com/test/ecommerce-api}{github.com/test/ecommerce-api}
+\begin{itemize}[leftmargin=1cm]
+    \item Pełnofunkcjonalna platforma e-commerce z Django REST Framework
+    \item Integracja z systemami płatności Stripe i PayPal
+    \item Implementacja systemu rekomendacji produktów
+\end{itemize}
+
+\textbf{Microservices Architecture} \hfill \textit{2022}\\
+\href{https://github.com/test/microservices-demo}{github.com/test/microservices-demo}
+\begin{itemize}[leftmargin=1cm]
+    \item Przykład architektury mikroserwisów z Docker i Kubernetes
+    \item Implementacja komunikacji między serwisami przez RabbitMQ
+    \item Monitoring i logowanie z ELK Stack
+\end{itemize}
+
+\textbf{API Documentation Tool} \hfill \textit{2021}\\
+\href{https://github.com/test/api-docs-generator}{github.com/test/api-docs-generator}
+\begin{itemize}[leftmargin=1cm]
+    \item Narzędzie do automatycznego generowania dokumentacji API
+    \item Integracja z OpenAPI/Swagger
+\end{itemize}
+
+% Umiejętności techniczne
+\section{Umiejętności}
+
+\begin{itemize}[leftmargin=1cm]
+    \item \textbf{Języki programowania:} Python, JavaScript, SQL, Bash
+    \item \textbf{Frameworki:} Django, Django REST Framework, Flask, FastAPI
+    \item \textbf{Bazy danych:} PostgreSQL, MySQL, Redis, MongoDB
+    \item \textbf{Narzędzia DevOps:} Docker, Kubernetes, Git, CI/CD
+    \item \textbf{Chmura:} AWS (EC2, RDS, S3), Google Cloud Platform
+    \item \textbf{Testowanie:} pytest, unittest, Selenium
+    \item \textbf{Monitoring:} Prometheus, Grafana, ELK Stack
+    \item \textbf{API:} REST, GraphQL, WebSockets
+    \item \textbf{Metodologie:} Agile, Scrum, TDD, Code Review
+\end{itemize}
+
+% Edukacja
+\section{Edukacja}
+
+\textbf{Informatyka} \hfill \textit{2015 - 2019}\\
+\textit{Uniwersytet TEST} \hfill Miasto TEST, Polska
+\begin{itemize}[leftmargin=1cm]
+    \item Specjalizacja: Systemy informatyczne
+    \item Praca dyplomowa: "Optymalizacja zapytań SQL w aplikacjach webowych"
+    \item Średnia ocen: 4.2/5.0
+\end{itemize}
+
+% Certyfikaty i kursy
+\section{Certyfikaty i kursy}
+
+\begin{itemize}[leftmargin=1cm]
+    \item \textbf{AWS Certified Solutions Architect} - Amazon Web Services (2023)
+    \item \textbf{Django for Professionals} - Udemy (2022)
+    \item \textbf{Docker and Kubernetes} - Coursera (2021)
+    \item \textbf{PostgreSQL Advanced} - PostgreSQL University (2020)
+    \item \textbf{Python Advanced Programming} - Python Institute (2019)
+\end{itemize}
+
+% Języki
+\section{Języki}
+
+\begin{itemize}[leftmargin=1cm]
+    \item \textbf{Polski:} Język ojczysty
+    \item \textbf{Angielski:} Biegły (C1) - certyfikat TOEFL
+    \item \textbf{Niemiecki:} Średnio zaawansowany (B2)
+\end{itemize}
+
+% Zainteresowania
+\section{Zainteresowania}
+
+\begin{itemize}[leftmargin=1cm]
+    \item Open source - aktywny kontrybutor projektów Python
+    \item Blogowanie o technologiach backend - \href{https://test.example.com/blog}{test.example.com/blog}
+    \item Uczestnictwo w konferencjach tech (PyCon, DjangoCon)
+    \item Sporty: bieganie, wspinaczka
+    \item Literatura science-fiction
+\end{itemize}
+
+% Klauzula RODO
+\section{Klauzula RODO}
+
+Wyrażam zgodę na przetwarzanie danych osobowych zawartych w niniejszym CV przez potencjalnych pracodawców w celu przeprowadzenia procesu rekrutacji na stanowisko Programista Backend, zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (RODO).
+
+\end{document}

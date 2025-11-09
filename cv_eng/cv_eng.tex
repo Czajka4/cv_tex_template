@@ -1,0 +1,196 @@
+% !TEX program = pdflatex
+% Compiler: PdfLaTeX
+% Encoding: UTF-8
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc} % UTF-8 encoding
+\usepackage[margin=1.2cm]{geometry} % Document margins - reduced for more compact appearance
+\usepackage{enumitem} % Better lists
+\usepackage{hyperref} % Links
+\usepackage{xcolor} % Colors
+\usepackage{titlesec} % Section title formatting
+\usepackage{graphicx} % Image handling
+\usepackage{helvet} % Helvetica font (similar to Arial)
+\usepackage[T1]{fontenc} % Font encoding for special characters
+
+% Navy color definition
+\definecolor{navy}{RGB}{0,0,128}
+
+% Font configuration - Helvetica as main font
+\renewcommand{\familydefault}{\sfdefault}
+
+% Hyperlink configuration
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue,
+    citecolor=black
+}
+
+% Section title formatting - navy color
+\titleformat{\section}
+{\large\bfseries\color{navy}}
+{}
+{0em}
+{}[\color{navy}\titlerule] % Thin line after section title in navy color
+
+% Remove section numbering
+\setcounter{secnumdepth}{0}
+
+% Remove paragraph indents
+\setlength{\parindent}{0pt}
+
+% Spacing between paragraphs
+\setlength{\parskip}{6pt}
+
+% Reduce spacing between list items
+\setlist{itemsep=2pt, parsep=2pt, topsep=4pt}
+
+\begin{document}
+
+% CV Header - personal data on the left, photo on the right
+\begin{minipage}[t]{0.6\textwidth}
+    % First and last name - large, bold
+    {\Huge\bfseries Jon Smith}\\[0.01cm]
+    
+    % Job title
+    {\Large Backend Developer}\\[0.1cm]
+    
+    % Contact information
+    \textbf{Email:} test@example.com\\[0.1cm]
+    \textbf{Phone:} +48 000 000 000\\[0.1cm]
+    \textbf{Location:} Test City, Poland\\[0.1cm]
+    
+    % Links
+    \textbf{GitHub:} \href{https://github.com/test}{https://github.com/test}\\[0.1cm]
+    \textbf{LinkedIn:} \href{https://www.linkedin.com/test}{https://www.linkedin.com/test}\\[0.1cm]
+\end{minipage}
+\hfill
+% Photo on the right side - aligned with top of text
+\begin{minipage}[t]{0.2\textwidth}
+    \vspace{-0.7cm} % Slight upward shift
+    \includegraphics[width=\textwidth]{img/img_template.png}
+\end{minipage}
+
+
+% Professional summary
+\section{Summary}
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+% Work experience
+\section{Work Experience}
+
+\textbf{Senior Backend Developer} \hfill \textit{2022 - present}\\
+\textit{Company ABC Ltd.} \hfill Test City, Poland
+\begin{itemize}[leftmargin=1cm]
+    \item Design and implementation of REST APIs for e-commerce applications
+    \item PostgreSQL database performance optimization
+\end{itemize}
+
+\textbf{Backend Developer} \hfill \textit{2020 - 2022}\\
+\textit{Company XYZ Ltd.} \hfill Test City, Poland
+\begin{itemize}[leftmargin=1cm]
+    \item Development of Django applications for corporate clients
+    \item Integration with external APIs and payment systems
+    \item Implementation of authentication and authorization systems
+    \item Conducting code reviews and unit tests
+\end{itemize}
+
+\textbf{Junior Backend Developer} \hfill \textit{2019 - 2020}\\
+\textit{Startup TEST} \hfill Test City, Poland
+\begin{itemize}[leftmargin=1cm]
+    \item Creating simple APIs in Python/Flask
+    \item Working with MySQL databases
+    \item Collaboration with frontend team on API integration
+\end{itemize}
+
+% Projects and portfolio
+\section{Projects/Portfolio}
+
+\textbf{E-commerce Platform} \hfill \textit{2023}\\
+\href{https://github.com/test/ecommerce-api}{github.com/test/ecommerce-api}
+\begin{itemize}[leftmargin=1cm]
+    \item Full-featured e-commerce platform with Django REST Framework
+    \item Integration with Stripe and PayPal payment systems
+    \item Implementation of product recommendation system
+\end{itemize}
+
+\textbf{Microservices Architecture} \hfill \textit{2022}\\
+\href{https://github.com/test/microservices-demo}{github.com/test/microservices-demo}
+\begin{itemize}[leftmargin=1cm]
+    \item Example microservices architecture with Docker and Kubernetes
+    \item Implementation of inter-service communication via RabbitMQ
+    \item Monitoring and logging with ELK Stack
+\end{itemize}
+
+\textbf{API Documentation Tool} \hfill \textit{2021}\\
+\href{https://github.com/test/api-docs-generator}{github.com/test/api-docs-generator}
+\begin{itemize}[leftmargin=1cm]
+    \item Tool for automatic API documentation generation
+    \item Integration with OpenAPI/Swagger
+    \item Plugin for Django and Flask
+\end{itemize}
+
+% Technical skills
+\section{Skills}
+
+\begin{itemize}[leftmargin=1cm]
+    \item \textbf{Programming Languages:} Python, JavaScript, SQL, Bash
+    \item \textbf{Frameworks:} Django, Django REST Framework, Flask, FastAPI
+    \item \textbf{Databases:} PostgreSQL, MySQL, Redis, MongoDB
+    \item \textbf{DevOps Tools:} Docker, Kubernetes, Git, CI/CD
+    \item \textbf{Cloud:} AWS (EC2, RDS, S3), Google Cloud Platform
+    \item \textbf{Testing:} pytest, unittest, Selenium
+    \item \textbf{Monitoring:} Prometheus, Grafana, ELK Stack
+    \item \textbf{API:} REST, GraphQL, WebSockets
+    \item \textbf{Methodologies:} Agile, Scrum, TDD, Code Review
+\end{itemize}
+
+% Education
+\section{Education}
+
+\textbf{Computer Science} \hfill \textit{2015 - 2019}\\
+\textit{Test University} \hfill Test City, Poland
+\begin{itemize}[leftmargin=1cm]
+    \item Specialization: Information Systems
+    \item Thesis: "SQL Query Optimization in Web Applications"
+    \item GPA: 4.2/5.0
+\end{itemize}
+
+% Certificates and courses
+\section{Certificates and Courses}
+
+\begin{itemize}[leftmargin=1cm]
+    \item \textbf{AWS Certified Solutions Architect} - Amazon Web Services (2023)
+    \item \textbf{Django for Professionals} - Udemy (2022)
+    \item \textbf{Docker and Kubernetes} - Coursera (2021)
+    \item \textbf{PostgreSQL Advanced} - PostgreSQL University (2020)
+    \item \textbf{Python Advanced Programming} - Python Institute (2019)
+\end{itemize}
+
+% Languages
+\section{Languages}
+
+\begin{itemize}[leftmargin=1cm]
+    \item \textbf{Polish:} Native
+    \item \textbf{English:} Fluent (C1) - TOEFL certificate
+    \item \textbf{German:} Intermediate (B2)
+\end{itemize}
+
+% Interests
+\section{Interests}
+
+\begin{itemize}[leftmargin=1cm]
+    \item Open source - active contributor to Python projects
+    \item Blogging about backend technologies - \href{https://test.example.com/blog}{test.example.com/blog}
+    \item Attending tech conferences (PyCon, DjangoCon)
+    \item Sports: running, climbing
+    \item Science fiction literature
+\end{itemize}
+
+% GDPR clause
+\section{GDPR Clause}
+
+I consent to the processing of personal data contained in this CV by potential employers for the purpose of conducting the recruitment process for the position of Backend Developer, in accordance with Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (GDPR).
+
+\end{document}
